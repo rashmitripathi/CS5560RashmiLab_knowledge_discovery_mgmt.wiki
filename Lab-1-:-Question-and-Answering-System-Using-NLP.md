@@ -19,3 +19,6 @@ b.	Add some useful information about your project from analytics graph to Wiki P
 
 
 
+References:
+
+http://allaboutscala.com/tutorials/chapter-1-getting-familiar-intellij-ide/getting-started-sbt-import-dependencies-build-sbt/
