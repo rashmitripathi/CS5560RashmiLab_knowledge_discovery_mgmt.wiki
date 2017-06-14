@@ -36,33 +36,61 @@ I have imported matplotlib library in PyCharm and used the same to plot linear r
 
 Created the repository and below is the link for scala and python code.
 
-Link:
+Python Link:
 [https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/Source/Lab%201-A/Linear1.py](Python)
 
 Scala Link:
 [https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/tree/master/Lab%201/Source/Lab%201-A/FirstSBTScalaProject](Scala)
 
 
-Cloning Github Remote:
+### Cloning Github Remote:
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/clone1.png)
 
-Addition of files:
+### Addition of files:
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitadd.png)
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitcommit.png)
 
 
-4.	Create ZenHub Tool Account. 
+## 4.	Create ZenHub Tool Account. 
 
-a.	Create a board, 3 iterations, at least 5 tasks and show the analytics graph. 
-b.	Add some useful information about your project from analytics graph to Wiki Page.
+## a.	Create a board, 3 iterations, at least 5 tasks and show the analytics graph. 
+## b.	Add some useful information about your project from analytics graph to Wiki Page.
 
-5.Create a simple question answering system as an extension of the dataset and tasks done in ICE 2
+Created the project plan for my individual project. Below is the snapshot of the same.
+My project have five tasks to do overall:
+
+
+### Board:
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/board.JPG)
+
+### Iterations
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/3iterations.JPG)
+
+
+### Iteration 1 task:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/1iteration.JPG)
+
+### Iteration 1 Analytics Graph:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/iteration1.JPG)
+
+### Iteration 2 task:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/2iteration.JPG)
+
+### Iteration 3 task:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/3iteration.JPG)
+
+## 5.Create a simple question answering system as an extension of the dataset and tasks done in ICE 2
 
 
 
-References:
+##References:
 
 http://allaboutscala.com/tutorials/chapter-1-getting-familiar-intellij-ide/getting-started-sbt-import-dependencies-build-sbt/
+Class Tutorial
