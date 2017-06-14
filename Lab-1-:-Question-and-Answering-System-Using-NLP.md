@@ -1,6 +1,23 @@
 
-1.	Create a Scala project 
-In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
+##1.	Create a Scala project.In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
+
+I have added logger library and used the same in RashmiLogger.scala file.
+
+###  Creation of project
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/scala1.JPG)
+
+###  Creation of project
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/scala1.JPG)
+
+###  Addition of Library
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/scala2.JPG)
+
+###  Output
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/scala3.JPG)
+
 
 2.	Create a Python project
 In PyCharm using Python. Add any library to Python Interpreter and use it in your project 
