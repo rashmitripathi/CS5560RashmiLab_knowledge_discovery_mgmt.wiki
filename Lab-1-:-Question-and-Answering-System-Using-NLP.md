@@ -1,5 +1,5 @@
 
-##1.	Create a Scala project.In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
+## 1.	Create a Scala project.In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
 
 I have added logger library and used the same in RashmiLogger.scala file.
 
@@ -7,9 +7,6 @@ I have added logger library and used the same in RashmiLogger.scala file.
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/scala1.JPG)
 
-###  Creation of project
-
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/scala1.JPG)
 
 ###  Addition of Library
 
@@ -19,13 +16,43 @@ I have added logger library and used the same in RashmiLogger.scala file.
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/scala3.JPG)
 
 
-2.	Create a Python project
-In PyCharm using Python. Add any library to Python Interpreter and use it in your project 
+## 2.	Create a Python projectIn PyCharm using Python. Add any library to Python Interpreter and use it in your project 
 
-3.	Create GitHub Account. 
-a.	Create CS5560<your name>LabSubmission repository in remote Github. Clone it to local machine. 
-b.	In the repository push your projects (scala and python) into Lab Submission1 folder
-c.	Write a brief report on your submission using Wiki Page 
+I have imported matplotlib library in PyCharm and used the same to plot linear regression line.
+
+### Addition of Library 
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/python1.JPG)
+
+#Project code and output
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/python2.JPG)
+
+
+
+## 3.	Create GitHub Account. 
+## a.	Create CS5560<your name>LabSubmission repository in remote Github. Clone it to local machine. 
+## b.	In the repository push your projects (scala and python) into Lab Submission1 folder
+
+Created the repository and below is the link for scala and python code.
+
+Link:
+[https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/Source/Lab%201-A/Linear1.py](Python)
+
+Scala Link:
+[https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/tree/master/Lab%201/Source/Lab%201-A/FirstSBTScalaProject](Scala)
+
+
+Cloning Github Remote:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/clone1.png)
+
+Addition of files:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitadd.png)
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitcommit.png)
+
 
 4.	Create ZenHub Tool Account. 
 
