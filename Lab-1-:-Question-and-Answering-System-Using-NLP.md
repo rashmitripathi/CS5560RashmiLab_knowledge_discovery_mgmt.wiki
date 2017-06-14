@@ -49,9 +49,9 @@ Scala Link:
 
 ### Addition of files:
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitadd.png)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitadd.jpg)
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitcommit.png)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/gitcommit.jpg)
 
 
 ## 4.	Create ZenHub Tool Account. 
@@ -92,7 +92,7 @@ We have used the bbc sports dataset for review.
 
 ### Dataset:
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/loaded dataset.JPG)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/loadeddataset.JPG)
 
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/sampledataset.JPG)
