@@ -88,6 +88,37 @@ My project have five tasks to do overall:
 
 ## 5.Create a simple question answering system as an extension of the dataset and tasks done in ICE 2
 
+We have used the bbc sports dataset for review.
+
+### Dataset:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/loaded dataset.JPG)
+
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/sampledataset.JPG)
+
+### Code for parsing question:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/quesans2.JPG)
+
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/quesans3.JPG)
+
+
+
+### Code for parsing answer an analysing dataset:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/parsingDataset.JPG)
+
+
+### output1 :
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/Output1.JPG)
+
+### output2 
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%201/documentation/output2.JPG)
+
 
 
 ##References:
