@@ -7,17 +7,17 @@
 ## Spark Tasks:
 ## a.	Map vs FlatMap
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/1.JPG)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/1.jpg)
 
 
 ## b.	Map Reduce
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/2.JPG)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/2.jpg)
 
 
 ## c.	Group by Starting Letter (Draw diagram how the spark methods used changes the data )
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/3.JPG)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/3.jpg)
 
 
 
