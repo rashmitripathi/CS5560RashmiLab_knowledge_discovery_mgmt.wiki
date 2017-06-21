@@ -38,6 +38,6 @@ Third question:
 ## Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your repo
 
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/process.JPG)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/process.jpg)
 
 
