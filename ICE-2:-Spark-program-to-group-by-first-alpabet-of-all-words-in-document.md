@@ -31,9 +31,9 @@ I have created the function in JAVA as shown in screen shot below:
 
 ## b.	Call the function F from a Spark Transformation function
 
-https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/ice2.JPG
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/ice2.JPG)
 
 ### OUTPUT:
 
-https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/ice2o.JPG
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%202/documentation/ice2o.JPG)
 
