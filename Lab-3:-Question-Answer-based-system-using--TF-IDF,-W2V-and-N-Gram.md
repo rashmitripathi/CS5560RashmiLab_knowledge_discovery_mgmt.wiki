@@ -24,6 +24,16 @@ Answer:
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/qanda2.JPG)
 
+Sample question:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/q7.JPG)
+
+
+Answer:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/q8.JPG)
+
+
 
 
 ## References
