@@ -34,6 +34,9 @@ Answer:
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/q8.JPG)
 
 
+### Link for ICE -3 
+
+https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/wiki/ICE-3---TF-IDF-and-W2V
 
 
 ## References
