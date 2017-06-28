@@ -9,7 +9,7 @@ w2v code to parse and see linewise answers
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/qanda5.JPG)
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/qanda2.JPG)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/qanda6.JPG)
 
 Reading dataset and then asking for question from user
 
