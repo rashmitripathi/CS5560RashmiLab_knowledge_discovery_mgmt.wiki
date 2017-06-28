@@ -42,7 +42,7 @@ Screenshot:
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/w2v.JPG)
 
 ## a.	Try without NLP
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/w2vtfidf.JPG.JPG)
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/w2vtfidf.JPG)
 
 ## b.	Try with Lemmatization
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%203/documentation/w2vtfidflemma.JPG)
