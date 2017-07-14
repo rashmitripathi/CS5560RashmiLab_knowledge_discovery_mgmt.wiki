@@ -36,9 +36,13 @@ Code changes:
 
 # 3)FV3: Data => TFIDF  => Feature Vector.
 
-![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/24.JPG)
+Code Changes:
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/25.JPG)
+
+Output:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/24.JPG)
 
 
 # Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
