@@ -47,6 +47,43 @@ Output:
 
 # Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
 # 1)Random Forest 
+
+FV1
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/37.JPG)
+
+FV2
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/38.JPG)
+
+FV3
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/39.JPG)
+
 # 2)Naïve Bayes
+
+FV1
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/34.JPG)
+
+FV2
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/35.JPG)
+
+FV3
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/36.JPG)
+
 # 3)Decision Tree.
-# Report your insights on each of the task.Question Answering system should be able to enrich the questions and answers based Machine Learning approaches (classification of questions and answers).
+
+FV1
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/31.JPG)
+
+FV2
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/32.JPG)
+
+FV3
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/33.JPG)
+
