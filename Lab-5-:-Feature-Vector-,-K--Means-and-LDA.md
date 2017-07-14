@@ -87,3 +87,7 @@ FV3
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%205/documentaion/33.JPG)
 
+
+
+# ICE
+
