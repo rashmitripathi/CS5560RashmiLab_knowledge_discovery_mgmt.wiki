@@ -13,9 +13,13 @@ My Own Ontology visualization
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%206/documentaion/2.JPG)
 
-Ontology Visualization:
+My own ontology file
 
 ![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%206/documentaion/3.JPG)
+
+Ontology Visualization:
+
+![](https://github.com/rashmitripathi/CS5560RashmiLab_knowledge_discovery_mgmt/blob/master/Lab%206/documentaion/9.JPG)
 
 # iii.	Formulate 5 valid and informative queries and execute them. Report the results
 
